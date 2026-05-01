@@ -1,0 +1,13 @@
+body{
+    font-family:arial;
+    background-image:url('https://i.imgur.com/n6amjII.jpeg');
+    background-size:cover;
+    background-position:center;
+}
+
+header{
+    background-color:rgb(31, 3, 31);
+    color: pink;
+    text-align:center;
+    padding:20px;
+}
